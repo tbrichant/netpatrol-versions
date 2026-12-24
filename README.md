@@ -2,7 +2,7 @@
 
 *[English below](#netpatrol-versions-and-fixes)*
 
-NetPatrol est une app pour Mac qui surveille la qualité de votre connexion : ping, débits, coupures.
+**Votre Internet est lent ? Prouvez-le.** NetPatrol, une app pour Mac, mesure votre connexion jour et nuit, vous dit d'où vient probablement le problème et prépare un rapport pour votre fournisseur.
 
 Cette page liste les versions publiées. Votre version est affichée dans **Réglages → Général**. Seule la dernière reçoit des corrections de sécurité.
 
@@ -20,7 +20,7 @@ Si vous activez la recherche de mises à jour, NetPatrol lit le fichier [`versio
 
 # NetPatrol: versions and fixes
 
-NetPatrol is a Mac app that monitors the quality of your connection: ping, speeds, outages.
+**Slow Internet? Prove it.** NetPatrol, a Mac app, measures your connection day and night, tells you where the problem probably comes from and prepares a report for your provider.
 
 This page lists the published versions. Your version is shown in **Settings → General**. Only the latest one receives security fixes.
 
